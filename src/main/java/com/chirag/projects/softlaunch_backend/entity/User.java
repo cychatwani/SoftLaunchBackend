@@ -7,30 +7,20 @@ import lombok.experimental.FieldDefaults;
 
 import java.time.Instant;
 
-/* TODO
-*  1) Make Login Type for the google login jwt for now lets finish with the password login
-*  */
-
 @Getter
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class User {
-    Long id;
 
+    Long id;
 
     String email;
     String passwordHash;
-
-
-    String givenName;
-    String surName;
-    String fullName;
-
+    String name;
 
     String avatarUrl;
-
     Instant createdAt;
     Instant updatedAt;
-    Instant deletedAt;
 
+    Instant deletedAt; //soft delete
 }

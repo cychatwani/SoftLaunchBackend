@@ -11,6 +11,7 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class Project {
+
     Long id;
 
     String name;
@@ -21,7 +22,6 @@ public class Project {
 
     Instant createdAt;
     Instant updatedAt;
-    Instant deletedAt;
-
+    Instant deletedAt; //soft delete
 
 }

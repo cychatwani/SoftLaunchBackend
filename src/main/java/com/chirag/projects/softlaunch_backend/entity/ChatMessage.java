@@ -1,6 +1,5 @@
 package com.chirag.projects.softlaunch_backend.entity;
 
-
 import com.chirag.projects.softlaunch_backend.enums.MessageRole;
 import lombok.AccessLevel;
 import lombok.Getter;
@@ -13,17 +12,17 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class ChatMessage {
+
     Long id;
-
-    ChatSession session;
-
+    ChatSession chatSession;
 
     String content;
-    Long tokenUsed;
 
-    String toolCalls;
     MessageRole role;
+
+    String toolCalls; // JSON Array of Tools Called
+
+    Integer tokensUsed;
+
     Instant createdAt;
-
-
 }

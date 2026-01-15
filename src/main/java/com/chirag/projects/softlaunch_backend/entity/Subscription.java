@@ -12,20 +12,20 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class Subscription {
+
     Long id;
 
     User user;
-
     Plan plan;
 
-    String stripeCustomerId;
-    String stripeSubscriptionID;
     SubscriptionStatus status;
 
+    String stripeCustomerId;
+    String stripeSubscriptionId;
 
     Instant currentPeriodStart;
     Instant currentPeriodEnd;
-    Boolean cancelPeriodEnd = false;
+    Boolean cancelAtPeriodEnd = false;
 
     Instant createdAt;
     Instant updatedAt;

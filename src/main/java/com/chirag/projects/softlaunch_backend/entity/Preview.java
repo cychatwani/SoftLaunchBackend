@@ -12,19 +12,20 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class Preview {
-     Long id;
-     Project project;
 
-     String namespace;
-     String podName;
-     String previewUrl;
+    Long id;
 
-     PreviewStatus status;
+    Project project;
 
+    String namespace;
+    String podName;
+    String previewUrl;
 
-     Instant startedAt;
-     Instant terminatedAt;
+    PreviewStatus status;
 
-     Instant createdAt;
+    Instant startedAt;
+    Instant terminatedAt;
+
+    Instant createdAt;
 
 }

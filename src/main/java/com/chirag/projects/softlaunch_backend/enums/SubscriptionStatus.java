@@ -1,10 +1,5 @@
 package com.chirag.projects.softlaunch_backend.enums;
 
 public enum SubscriptionStatus {
-    ACTIVE,
-    TRAILING,
-    CANCELED,
-    PAST_DUE,
-    INCOMPLETE
-
+    ACTIVE, TRIALING, CANCELED, PAST_DUE, INCOMPLETE
 }

@@ -1,5 +1,6 @@
 package com.chirag.projects.softlaunch_backend.entity;
 
+
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,6 +12,7 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class ProjectFile {
+
     Long id;
 
     Project project;
@@ -20,9 +22,11 @@ public class ProjectFile {
     String minioObjectKey;
 
     Instant createdAt;
-    Instant deletedAt;
+
     Instant updatedAt;
 
     User createdBy;
+
     User updatedBy;
+
 }

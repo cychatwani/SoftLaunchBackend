@@ -11,8 +11,9 @@ import java.time.Instant;
 @Setter
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class ChatSession {
-    Long id;
+
     Project project;
+
     User user;
 
     String title;
@@ -20,5 +21,5 @@ public class ChatSession {
     Instant createdAt;
     Instant updatedAt;
 
-    Instant deletedAt;
+    Instant deletedAt; //soft delete
 }
